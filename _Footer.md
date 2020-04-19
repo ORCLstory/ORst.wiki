@@ -1,0 +1,1 @@
+[トップページに戻る](https://github.com/ORCLstory/ORst/wiki)
